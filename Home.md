@@ -56,9 +56,7 @@ This Wiki provides a list of resources to help you get started with Zk-based sys
 
 * [Plonky2 Repo](https://github.com/mir-protocol/plonky2)
 
-* [Pl
-
-onky2 Video Tutorial](https://www.youtube.com/watch?v=p77Av0sXKQ4)
+* [Plonky2 Video Tutorial](https://www.youtube.com/watch?v=p77Av0sXKQ4)
 
 * [Plonky2 Tutorial Part I](https://polymerlabs.medium.com/a-tutorial-on-writing-zk-proofs-with-plonky2-part-i-be5812f6b798)
 * [Plonky2 Tutorial Part II](https://polymerlabs.medium.com/a-tutorial-on-writing-proofs-with-plonky2-part-ii-23f7a93ebabc)
