@@ -16,6 +16,12 @@ This Wiki provides a list of resources to help you get started with Zk-based sys
 
 * [Zk-based Intro Course](https://www.youtube.com/watch?v=-2qHqfqPeR8&list=PLvvyxOd1rILerZHAs52Z36fyBBK1HHP8b)
 
+## Vitalik Buterin's Introductions to Zk Concepts
+
+1. [Quadratic Arithmetic Programs: from Zero to Hero](https://medium.com/@VitalikButerin/quadratic-arithmetic-programs-from-zero-to-hero-f6d558cea649)
+2. [Exploring Elliptic Curve Pairings](https://medium.com/@VitalikButerin/exploring-elliptic-curve-pairings-c73c1864e627)
+3. [Zk-SNARKs Under the Hood](https://medium.com/@VitalikButerin/zk-snarks-under-the-hood-b33151a013f6)
+
 ## Podcasts and Channels
 
 1. [Zero Knowledge Podcast](https://lnkd.in/dUy24XDp)
