@@ -40,6 +40,12 @@ This Wiki provides a list of resources to help you get started with Zk-based sys
 
 4. [ZK Recursion Explainer Video](https://lnkd.in/dfT4_ARs)
 
+## Justin Thaler's Resources
+
+1. [Thaler's Book](https://people.cs.georgetown.edu/jthaler/ProofsArgsAndZK.pdf)
+
+2. [Thaler Book study group](https://www.youtube.com/playlist?list=PLj80z0cJm8QEmZkGgSOLpr_8B08SCWVQ7)
+
 ## Bugs and Vulnerabilities
 
 * [Repo with Common Vulnerabilities and Zk Bugs](https://github.com/0xPARC/zk-bug-tracker)
