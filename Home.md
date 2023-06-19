@@ -84,3 +84,7 @@ This Wiki provides a list of resources to help you get started with Zk-based sys
 - [EthDos blog post](https://ethdos.xyz/blog)
 
 - [EthDos code](https://github.com/ethdos/ethdosnumber)
+
+## ZK recursion high level mathematical overview
+
+- https://www.youtube.com/playlist?list=PLBJMt6zV1c7GeKkR2SUhzx9KSJ9TsEx6n
