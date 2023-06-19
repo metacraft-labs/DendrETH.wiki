@@ -74,3 +74,13 @@ This Wiki provides a list of resources to help you get started with Zk-based sys
 * [Plonky2 Tutorial Part II](https://polymerlabs.medium.com/a-tutorial-on-writing-proofs-with-plonky2-part-ii-23f7a93ebabc)
 
 * [Sha256 Proving Speed Comparison](https://github.com/Sladuca/sha256-prover-comparison)
+
+## Groth16 Recursion
+
+- [Groth16 Recursion Explained](https://www.youtube.com/watch?v=JgJPKwOEWSU)
+
+- [Understanding Groth16 Recursion](https://0xparc.org/blog/groth16-recursion)
+
+- [EthDos blog post](https://ethdos.xyz/blog)
+
+- [EthDos code](https://github.com/ethdos/ethdosnumber)
