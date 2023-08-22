@@ -50,6 +50,8 @@ This Wiki provides a list of resources to help you get started with Zk-based sys
 
 * [Repo with Common Vulnerabilities and Zk Bugs](https://github.com/0xPARC/zk-bug-tracker)
 
+* [Circom assertions don't add constraints](https://chainsecurity.com/circom-assertions-misconceptions-and-deceptions/)
+
 ## Other Resources
 
 * [Bridges](https://jim.mirror.xyz/a9PxnNed9o8DSpssUBQeZTvRASmDaY_HDAnGXOMyeFY)
